@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Estoque",
+  "description": "Landing page moderna e interativa para promover um aplicativo de gestão de estoque completo, com calculadora de ROI de estoque e simulação de painel de controle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
